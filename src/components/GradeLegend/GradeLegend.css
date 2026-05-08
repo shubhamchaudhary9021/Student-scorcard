@@ -1,0 +1,48 @@
+.grade-legend {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  min-width: 185px;
+  animation: fadeIn 0.4s ease both;
+}
+
+.grade-legend__title {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.grade-legend__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.grade-legend__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid;
+  background: rgba(255, 255, 255, 0.02);
+  transition: background 0.15s;
+}
+
+.grade-legend__item:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.grade-legend__label {
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.grade-legend__range {
+  font-size: 11px;
+  color: rgba(226, 217, 243, 0.3);
+}

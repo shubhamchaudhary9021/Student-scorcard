@@ -1,0 +1,230 @@
+/* ===== ROOT COLORS ===== */
+:root {
+  --bg: #050505;
+  --surface: rgba(17, 17, 17, 0.85);
+  --border: rgba(255, 255, 255, 0.08);
+
+  --purple: #8b5cf6;
+  --teal: #2dd4bf;
+  --gold: #fbbf24;
+  --red: #f87171;
+
+  --text: #e5e7eb;
+  --muted: rgba(226, 217, 243, 0.3);
+}
+
+/* ===== GLOBAL ===== */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+/* ===== BACKGROUND GRID ===== */
+.app__grid-bg {
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(139, 92, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  z-index: 0;
+}
+
+/* ===== BLOBS ===== */
+.app__blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(90px);
+  z-index: 0;
+}
+
+.app__blob--1 {
+  top: -120px;
+  left: -120px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(139,92,246,0.25), transparent 70%);
+}
+
+.app__blob--2 {
+  bottom: -100px;
+  right: -100px;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(45,212,191,0.2), transparent 70%);
+}
+
+/* ===== CONTAINER ===== */
+.app__container {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: auto;
+  padding: 28px 16px 50px;
+}
+
+/* ===== STATS ===== */
+.app__stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+/* ===== SEARCH ===== */
+.app__search-wrapper {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.app__search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.6;
+}
+
+.app__search-input {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 40px;
+  color: var(--text);
+  outline: none;
+  backdrop-filter: blur(10px);
+  transition: all 0.25s;
+}
+
+.app__search-input:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 14px rgba(139, 92, 246, 0.3);
+}
+
+.app__search-clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.app__search-clear:hover {
+  color: white;
+}
+
+/* ===== TABLE ===== */
+.student-table {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+
+.student-table__th {
+  padding: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.student-row__td {
+  padding: 12px;
+}
+
+/* ===== ROW HOVER ===== */
+.student-row {
+  transition: 0.25s;
+}
+
+.student-row:hover {
+  background: rgba(139, 92, 246, 0.08);
+}
+
+/* ===== TOPPER ===== */
+.topper {
+  box-shadow: 0 0 10px var(--gold);
+}
+
+/* ===== STATUS ===== */
+.pass {
+  color: var(--teal);
+}
+
+.fail {
+  color: var(--red);
+}
+
+/* ===== BUTTON ===== */
+button {
+  background: linear-gradient(135deg, var(--purple), var(--teal));
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+/* ===== INPUT ===== */
+input {
+  background: #111;
+  border: 1px solid var(--purple);
+  color: white;
+  border-radius: 6px;
+  padding: 6px;
+}
+
+/* ===== BOTTOM ROW ===== */
+.app__bottom-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* ===== FOOTER ===== */
+.app__footer {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 30px;
+  color: var(--muted);
+}
+
+.app__footer-dot--pass { color: var(--teal); }
+.app__footer-dot--fail { color: var(--red); }
+
+/* ===== CARD STYLE ===== */
+.card,
+.insight-card,
+.logs,
+.chart-container {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.15);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 700px) {
+  .student-table { font-size: 12px; }
+}
+
+@media (max-width: 580px) {
+  .app__bottom-row {
+    grid-template-columns: 1fr;
+  }
+}

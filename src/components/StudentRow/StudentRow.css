@@ -1,0 +1,187 @@
+.student-row {
+  border-bottom: 1px solid rgba(42, 32, 80, 0.7);
+  transition: background 0.15s ease;
+}
+
+.student-row:hover {
+  background: rgba(167, 139, 250, 0.05);
+}
+
+.student-row--topper {
+  background: rgba(245, 158, 11, 0.05);
+}
+
+.student-row--topper:hover {
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.student-row__td {
+  padding: 13px 16px;
+  vertical-align: middle;
+}
+
+/* ── Rank ─────────────────────────────────────────────────────── */
+.student-row__td--rank {
+  width: 60px;
+  text-align: center;
+}
+
+.rank {
+  font-weight: 700;
+  line-height: 1;
+}
+
+.rank--medal {
+  font-size: 20px;
+}
+
+.rank--number {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ── Name cell ────────────────────────────────────────────────── */
+.name-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.name-cell__crown {
+  font-size: 16px;
+  filter: drop-shadow(0 0 6px gold);
+  flex-shrink: 0;
+}
+
+.name-cell__text {
+  font-size: 14px;
+  color: var(--text);
+  letter-spacing: 0.02em;
+  cursor: default;
+  user-select: none;
+}
+
+.name-cell__text--topper {
+  color: var(--gold);
+  text-shadow: 0 0 10px rgba(245, 158, 11, 0.6);
+}
+
+.name-cell__input {
+  background: rgba(167, 139, 250, 0.1);
+  border: 1px solid rgba(167, 139, 250, 0.5);
+  border-radius: 7px;
+  color: var(--text);
+  font-size: 14px;
+  padding: 4px 10px;
+  outline: none;
+  width: 160px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.name-cell__input:focus {
+  border-color: var(--violet);
+  box-shadow: 0 0 10px rgba(167, 139, 250, 0.2);
+}
+
+/* ── Score cell ───────────────────────────────────────────────── */
+.score-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.score-cell__input {
+  width: 64px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--text);
+  font-size: 14px;
+  padding: 6px 8px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  flex-shrink: 0;
+}
+
+.score-cell__input:focus {
+  border-color: var(--violet);
+  box-shadow: 0 0 10px rgba(167, 139, 250, 0.15);
+}
+
+.score-cell__bar-track {
+  flex: 1;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+  overflow: hidden;
+  min-width: 60px;
+}
+
+.score-cell__bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+/* ── Grade badge ──────────────────────────────────────────────── */
+.grade-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  border: 1px solid;
+}
+
+/* ── Status badge ─────────────────────────────────────────────── */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  border: 1px solid;
+  white-space: nowrap;
+}
+
+.status-badge--pass {
+  color: var(--green);
+  border-color: rgba(52, 211, 153, 0.4);
+  background: rgba(52, 211, 153, 0.08);
+  text-shadow: 0 0 8px var(--green);
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.18);
+}
+
+.status-badge--fail {
+  color: var(--red);
+  border-color: rgba(248, 113, 113, 0.4);
+  background: rgba(248, 113, 113, 0.08);
+  text-shadow: 0 0 8px var(--red);
+  box-shadow: 0 0 10px rgba(248, 113, 113, 0.18);
+}
+
+.status-badge__dot {
+  font-size: 8px;
+}
+
+/* ── Delete button ────────────────────────────────────────────── */
+.delete-btn {
+  background: rgba(248, 113, 113, 0.08);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  border-radius: 7px;
+  color: var(--red);
+  font-size: 13px;
+  padding: 5px 10px;
+  line-height: 1;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.delete-btn:hover {
+  background: rgba(248, 113, 113, 0.18);
+  box-shadow: 0 0 12px rgba(248, 113, 113, 0.35);
+}

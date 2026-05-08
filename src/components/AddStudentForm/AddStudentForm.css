@@ -1,0 +1,74 @@
+.add-form {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 22px;
+  animation: fadeIn 0.4s ease both;
+}
+
+.add-form__title {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--violet);
+  margin-bottom: 14px;
+}
+
+.add-form__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.add-form__input {
+  flex: 1;
+  min-width: 150px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--text);
+  font-size: 14px;
+  padding: 10px 14px;
+  letter-spacing: 0.04em;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.add-form__input:focus {
+  border-color: rgba(167, 139, 250, 0.6);
+  box-shadow: 0 0 12px rgba(167, 139, 250, 0.15);
+}
+
+.add-form__input::placeholder {
+  color: rgba(226, 217, 243, 0.25);
+}
+
+.add-form__input--score {
+  max-width: 145px;
+}
+
+.add-form__btn {
+  background: linear-gradient(
+    135deg,
+    rgba(167, 139, 250, 0.35),
+    rgba(167, 139, 250, 0.15)
+  );
+  border: 1px solid rgba(167, 139, 250, 0.6);
+  border-radius: 9px;
+  color: var(--violet);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 10px 22px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px var(--violet);
+  white-space: nowrap;
+  transition: box-shadow 0.2s, background 0.2s, opacity 0.2s;
+}
+
+.add-form__btn:hover {
+  box-shadow: 0 0 18px rgba(167, 139, 250, 0.4);
+  opacity: 0.9;
+}
